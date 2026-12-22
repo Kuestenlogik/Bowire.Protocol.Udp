@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Kuestenlogik.Bowire" Version="2.19.0" />
+    <PackageVersion Include="Kuestenlogik.Bowire" Version="2.20.0" />
 
     <!-- Test-only -->
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
